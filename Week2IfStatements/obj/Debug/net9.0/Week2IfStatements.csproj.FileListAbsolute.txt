@@ -1,0 +1,14 @@
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/bin/Debug/net9.0/Week2IfStatements
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/bin/Debug/net9.0/Week2IfStatements.deps.json
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/bin/Debug/net9.0/Week2IfStatements.runtimeconfig.json
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/bin/Debug/net9.0/Week2IfStatements.dll
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/bin/Debug/net9.0/Week2IfStatements.pdb
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.AssemblyInfoInputs.cache
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.AssemblyInfo.cs
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.csproj.CoreCompileInputs.cache
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.dll
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/refint/Week2IfStatements.dll
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.pdb
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/Week2IfStatements.genruntimeconfig.cache
+/Users/ethelkoit/RiderProjects/Week2IfStatements/Week2IfStatements/obj/Debug/net9.0/ref/Week2IfStatements.dll
